@@ -1,0 +1,243 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    font-family: "plus jakarta sans", sans-serif;
+}
+nav{
+    display: flex;
+    background-color:midnightblue
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+}
+nav ul li{
+    display: inline;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+header{
+    display: flex;
+
+}               
+header .profile{
+    width: 450px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: grey;
+}
+header .profile img{
+    width: 90%;
+    height: 80%;
+    margin: 20px;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: 10% 20%;
+}
+
+header .title{
+    width:100%;
+    background-color:rgb(93, 80, 168);
+    color: black;
+    display: flex;
+    flex-direction:column ;
+}
+header .title .main p{
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(235, 70, 120);
+}
+
+header .title .main span{
+    color: rgb(235, 114, 114);
+    
+}
+
+header .title .sub p{
+    font-size: 15px;
+    font-weight: normal;
+    /* background-color: aqua; */
+   color: white;
+}
+.title .main, .title .sub{
+    display: flex;
+    margin-left: 20px;
+}
+
+section.main{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(82, 17, 117);                                                                                                      ;
+}
+section.main .post1{
+    display: flex;
+}
+section.main .post1 .img{
+    width: 40%;
+}
+section.main .post1 .exp{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+
+}
+/* setting content */
+
+.post1 img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 20px;
+    border-radius: 20px;
+}
+section.main h1{
+    margin-left: 20px;
+    color: white;
+   
+}
+section.main p{
+    color: white;
+}
+/* setting content */
+
+/* post2 */
+
+.title .main2, .title .sub{
+    display: flex;
+    margin-left: 20px;
+}
+section.main2 h1 {
+    margin-left: 20px;
+    color: white;
+}
+section.main2 p{
+    color: white;
+}
+section.main2 .post2{
+    display: flex;
+}
+section.main .post2 .img{
+    width: 40%;
+}
+section.main .post2 .exp{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+}
+section.main2{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(33, 7, 70);
+}
+.post2 img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 20px;
+    border-radius: 20px;
+}
+/* post2 */
+
+/* post3 */
+
+.title .main3, .title .sub{
+    display: flex;
+    margin-left: 20px;
+}
+section.main3 h1{
+    margin-left: 20px;
+    color: white;
+}
+section.main3 p{
+    color: white;
+}
+section.main3 .post3{
+    display: flex;
+}
+section.main3 .post3 .img{
+    width: 40%;
+}
+section.main3 .post3 .exp{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+}
+section.main3{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(16, 114, 93);
+}
+.post3 img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+/* post3 */
+
+/* post4 */
+
+.title .main4, .title .sub{
+    display: flex;
+    margin-left: 20px;
+}
+section.main4 h1{
+    margin-left: 20px;
+    color: white;
+}
+section.main4 p{
+    color: white;
+}
+section.main4 .post4{
+    display: flex;
+}
+section.main4 .post4 .img{
+    width: 40%;
+}
+section.main4 .post4 .exp{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+}
+section.main4{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(42, 11, 104);
+}
+.post4 img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 20px;
+    border-radius: 20px;
+    
+}
+
+/* post4 */
+
+/* settingfooter */
+
+footer{
+  width: 100%;
+  height: fit-content;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  position: sticky;
+  bottom: 0;
+  background-color: darkslategrey;
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+
+/* settingfooter */
